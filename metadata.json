@@ -1,0 +1,6 @@
+{
+  "name": "RADICI | راديتشي",
+  "description": "An archival museum and living memory platform documenting Palestinian history, geography, heritage, truth records, and voices of the roots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

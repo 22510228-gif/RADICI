@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  [dir="ltr"] body {
+    font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  }
+
+  [dir="rtl"] .font-editorial {
+    font-family: "Amiri", "Playfair Display", Georgia, serif;
+  }
+
+  [dir="ltr"] .font-editorial {
+    font-family: "Playfair Display", "Amiri", Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom Leaflet archival styling */
+.leaflet-container {
+  font-family: inherit;
+  background-color: #EBE6DF;
+}
+
+.dark .leaflet-container {
+  background-color: #181B18;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  background-color: rgba(247, 244, 238, 0.96);
+  backdrop-filter: blur(12px);
+  color: #1C1D1B;
+  border: 1px solid rgba(44, 62, 45, 0.14);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.dark .leaflet-popup-content-wrapper {
+  background-color: rgba(22, 25, 22, 0.96);
+  color: #EDEAE2;
+  border: 1px solid rgba(197, 160, 89, 0.22);
+}
+
+.leaflet-popup-tip {
+  background-color: rgba(247, 244, 238, 0.96);
+}
+
+.dark .leaflet-popup-tip {
+  background-color: rgba(22, 25, 22, 0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
